@@ -1,18 +1,6 @@
 #include <string>
 #include <vector>
 
-void fibonacci_sum() {
-    int f0 = 0, f1 = 1;
-    int acc = 0;
-    for (int i = 0; i < 10; ++i) {
-        acc += f0;
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)acc;
-}
-
 void sum_squares() {
     int acc = 0;
     for (int i = -5; i <= 5; ++i) acc += i * i;
@@ -27,24 +15,18 @@ void count_multiples() {
     (void)count;
 }
 
-void cube_value() {
-    int x = 7;
-    int cube = x * x * x;
-    (void)cube;
-}
-
 extern "C" int subtle_kite();
-extern "C" void frost_orbit();
-extern "C" void hidden_kite();
-extern "C" void lucid_marble();
+extern "C" void subtle_fjord();
+extern "C" void verdant_ripple();
+extern "C" void frost_meadow();
+extern "C" void misty_cove();
 
 int main() {
-    fibonacci_sum();
     sum_squares();
     count_multiples();
-    cube_value();
-    frost_orbit();
-    hidden_kite();
-    lucid_marble();
+    subtle_fjord();
+    verdant_ripple();
+    frost_meadow();
+    misty_cove();
     return subtle_kite();
 }
